@@ -21,24 +21,46 @@
 </header>
 <hr>
 
-<p>Things I have built outside work, mostly because I wanted them to exist.</p>
-
-<h2><a href="https://oasis-phi-one.vercel.app/">Scout</a></h2>
+<h2><a href="https://huggingface.co/spaces/SahilY/Muse-ClickWise-30B-demo">Muse-ClickWise-30B</a></h2>
+<p class="meta">2nd place, Meta track &middot; White Circle Halo (1,011 teams) &middot; Dec 2026</p>
 <p>
-Scout reads the back of the packet so you do not have to. Indian grocery shelves, the same
-quick-commerce shelves I work on by day, are full of products that sound healthy and are
-not, and the truth is usually in small print on the back. You search for a packaged food,
-and Scout reads its ingredients and nutrition label and gives you a plain verdict: worth
-buying, or worth skipping, and if you should skip it, what to reach for instead. It is an
-attempt to put a nutritionist's skepticism behind a search box.
+Zero-teacher VLM self-distillation + DPO on H200 ($38) teaching Muse-Glimmer-30B to refuse
+blocked or disabled UI clicks. Blind ClickWise accuracy rose 64.8% &rarr; 86.3% (ahead of
+Opus 5.5) with 29% fewer tokens and zero regression on GSM8K or IFEval.
+</p>
+<p class="links">
+<a href="https://huggingface.co/spaces/SahilY/Muse-ClickWise-30B-demo">Demo &amp; write-up</a> &middot;
+<a href="https://huggingface.co/SahilY/Muse-ClickWise-30B">Model</a> &middot;
+<a href="https://huggingface.co/datasets/SahilY/Muse-ClickWise-30B-data">Dataset</a> &middot;
+<a href="https://github.com/shlydv/halo/tree/muse-clickwise">Code</a>
+</p>
+
+<h2><a href="https://github.com/shlydv/halo/tree/opt-muse-glimmer-r3">Muse-Glimmer-30B GRPO Acceleration (3.70&times;)</a></h2>
+<p class="meta">Systems optimization &middot; White Circle Halo &middot; Dec 2026</p>
+<p>
+Sped up FSDP2 Offline GRPO on 8&times; H200 from 1.51 to 5.60 samples/s/GPU (past 8&times;
+B300) using varlen FA3, DP-LPT balancing, and fused Triton kernels.
+</p>
+<p class="links"><a href="https://github.com/shlydv/halo/tree/opt-muse-glimmer-r3">Code</a></p>
+
+<h2><a href="https://askscout.in">Scout</a></h2>
+<p class="meta">Live product &middot; <a href="https://askscout.in">askscout.in</a></p>
+<p>
+Scores ~13,000 Indian packaged foods from OCR'd back labels and nutrition panels, with
+natural-language search grounded through a plan &rarr; SQL &rarr; verify pipeline.
+</p>
+
+<h2>QCom-Bench</h2>
+<p class="meta">Multi-agent RL environment &middot; Oct 2026</p>
+<p>
+Deterministic 1-year dark-store simulation covering negotiation, assortment, and demand
+forecasting. Benchmarked frontier models and LoRA fine-tuned Qwen3-8B on verified runs.
 </p>
 
 <h2><a href="https://willowy-manatee-350884.netlify.app/">Nourish</a></h2>
+<p class="meta">Local-first web app</p>
 <p>
-Nourish is a small, private nutrition tracker: calories, protein, water, and seven-day
-averages, and very little else. There is no account to make and no cloud to trust;
-everything lives on your own device, and you can export it whenever you like. I built it
-because most tracking apps ask far more of you than they give back.
+Minimal, account-free nutrition tracker storing everything on device with one-click export.
 </p>
 
 </body>
